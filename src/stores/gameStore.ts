@@ -640,6 +640,7 @@ interface GameState {
 
   setShowQuarterDecision: (show: boolean) => void;
   handleQuarterDecision: (option: QuarterEventOption) => void;
+  actionPoints: number;
   decrementActionPoints: (taskId?: string) => boolean; // Optional taskId to track
   restartGame: () => void;
   clearPromotion: () => void;

@@ -17,6 +17,7 @@ export interface GameSave {
   organize_ability: number;
   communicate_ability: number;
   responsibility: number;
+  points: number;
   mistakes: number;
   current_position: string;
   game_quarter: number;
